@@ -1,0 +1,4 @@
+-r serve/requirements.txt
+-r muse/serve/requirements.txt
+numpy==2.5.4
+pytest==9.1.1

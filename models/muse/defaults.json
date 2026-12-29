@@ -1,0 +1,19 @@
+{
+  "OMP_NUM_THREADS": "40",
+  "MUSE_BESIDE": "1",
+  "MUSE_MAP": "0",
+  "MUSE_PAIR_ORDER": "1",
+  "MUSE_SHARED_PAIR": "1",
+  "MUSE_CHAIN_OPT": "1",
+  "MUSE_EPILOGUE_NVLINK": "1",
+  "MUSE_INTERLEAVE_PAIR": "1",
+  "MUSE_DRAFT_NA2": "1",
+  "MUSE_DRAFT_VEC": "1",
+  "MUSE_NVLINK_MBOX": "0",
+  "MUSE_FUSED_SUM_JOIN": "0",
+  "MUSE_CUDA_GRAPH": "0",
+  "MUSE_DEFER_V": "0",
+  "MUSE_PAIR_NP2": "0",
+  "MUSE_QKV_NA2": "0",
+  "MUSE_O_NA2": "0"
+}

@@ -1,0 +1,14 @@
+[Unit]
+Description=Voltaire Qwen inference
+
+[Service]
+WorkingDirectory=%h/voltaire
+ExecStart=%h/voltaire/.venv/bin/python %h/voltaire/voltaire.py qwen --weights %h/weights/qwen
+UMask=0077
+PrivateTmp=true
+NoNewPrivileges=true
+Restart=on-failure
+RestartSec=15
+
+[Install]
+WantedBy=default.target

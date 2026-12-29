@@ -1,0 +1,2 @@
+static constexpr const char* fields="run,streams,prompt_each,cap_decode_each,width,split,sampler,ubatch,prefill_ms,prefill_tok_s,steps,roots,matches,kept_decode,stopped,decode_ms,useful_tok_s,round_p50_ms,round_p95_ms,warm_rounds,steady_ms,steady_paid,steady_tok_s,draft_ms,target_ms,select_commit_ms,min_free_mib,hash,prompt_total,serial_prompt,pp_begin_ns,pp_end_ns,gen_begin_ns,gen_end_ns,computed_prompt_tokens,shared_prefix_tokens,prompt_replayed";
+// Voltaire contributors. GNU AGPL-3.0-only (LICENSE) with the additional permission in CUDA-EXCEPTION.md.
